@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Digital Reality Show Talent Management Platform – Frontend
 
-## Getting Started
+A modern web-based platform designed to connect emerging talents with judges, organizers, and entertainment industry professionals. The platform provides a digital environment where performers can showcase their abilities, participate in online auditions, and gain recognition through organized talent competitions.
 
-First, run the development server:
+Project Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+The Digital Reality Show Talent Management Platform aims to modernize the traditional talent audition and management process by introducing an accessible and centralized digital solution.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+The frontend provides an interactive and user-friendly interface that allows performers to manage their profiles, upload performance content, participate in auditions, and follow competition activities. It also supports judges and organizers in reviewing performances and managing talent-related activities.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Key Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+User-Friendly Interface: Responsive and intuitive user interface for different types of users.
 
-## Learn More
+Talent Profiles: Allows performers to create and manage their personal talent profiles.
 
-To learn more about Next.js, take a look at the following resources:
+Digital Auditions: Provides an online environment for participating in talent auditions.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Performance Showcase: Enables performers to present their skills through performance videos.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Competition Management: Supports access to talent competitions and related activities.
 
-## Deploy on Vercel
+Judging and Feedback: Provides interfaces for judges to review performances and provide evaluations.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Talent Rankings: Displays performer rankings and competition-related information.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Notifications: Helps users stay informed about important platform activities.
+
+Technology Stack
+
+Next.js – Frontend framework
+
+React.js – Component-based user interface development
+
+JavaScript – Application functionality
+
+HTML5 – Web page structure
+
+CSS3 / Tailwind CSS – Styling and responsive design
